@@ -1,0 +1,5 @@
+# Archivos locales de cada PC (no se suben)
+ultimo_usuario.txt
+ultimo_error.txt
+ultima_actualizacion.txt
+*.log
